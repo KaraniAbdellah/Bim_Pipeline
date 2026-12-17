@@ -17,3 +17,12 @@ id,date,city,reason,count
 16,2026-10-09,Tanger,changed_mind,8
 17,2026-10-09,Tanger,defective,13
 18,2026-10-09,Tanger,wrong_item,12
+19,2026-12-17,Agadir,changed_mind,13
+20,2026-12-17,Agadir,defective,11
+21,2026-12-17,Agadir,wrong_item,9
+22,2026-12-17,Casablanca,changed_mind,8
+23,2026-12-17,Casablanca,defective,18
+24,2026-12-17,Casablanca,wrong_item,8
+25,2026-12-17,Tanger,changed_mind,8
+26,2026-12-17,Tanger,defective,13
+27,2026-12-17,Tanger,wrong_item,12
